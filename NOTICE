@@ -1,0 +1,19 @@
+NOTICE
+======
+
+This entry is an original implementation of the published two-phase
+(Kociemba) cube-solving technique, written from the algorithm's description
+and the kit's public sources. No third-party solver code is included.
+
+Attribution
+-----------
+- The competition kit (`rubiks-cube-solver-01-run-20261129-kit`), including
+  its starter, checker, and baseline two-phase solver, is MIT-licensed;
+  the starter LICENSE is included in this repository. This entry builds on
+  the kit's stated conventions (facelet order, move numbering, HTM output)
+  but does not copy the baseline's code.
+- The symmetry-reduced two-phase technique follows the design published by
+  Herbert Kociemba and as implemented in the open-source min2phase project
+  (GPL-3.0). Only the technique was used; no min2phase code was copied.
+  The implementation here (coordinate definitions, table generation, search
+  driver) was written from scratch in this session.
